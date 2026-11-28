@@ -11,6 +11,8 @@ A small desk Christmas tree made of bent wire, eleven flickering LEDs and a 3D-p
 <p align="center">
   <img src="images/tree.jpg" width="40%" alt="LittleChristmasTree, unlit" />
   <img src="images/flicker.gif" width="40%" alt="LittleChristmasTree, LEDs flickering" />
+  <br/>
+  <img src="images/three-trees.jpg" width="80%" alt="Three LittleChristmasTrees glowing on a wood stove" />
 </p>
 
 ▶️ **YouTube Short:** [Let It Glow – DIY Wire Christmas Tree](https://youtube.com/shorts/buTyDkAZyXY) · Full build video coming soon on [@forgevolt](https://youtube.com/@forgevolt) <!-- TODO: add the full build video link -->
