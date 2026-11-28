@@ -19,7 +19,7 @@ A small desk Christmas tree made of bent wire, eleven flickering LEDs and a 3D-p
 
 ## How it works
 
-The tree outline is bent from **two parallel bare wires** that run a few millimetres apart, up one side, over the top and down the other. One wire is **+**, the other is **−**. Each LED is soldered straight across the pair, so all 11 LEDs sit **in parallel** on the two rails.
+The tree outline is bent from **two parallel bare wires** that run a few millimeters apart, up one side, over the top and down the other. One wire is **+**, the other is **−**. Each LED is soldered straight across the pair, so all 11 LEDs sit **in parallel** on the two rails.
 
 The LEDs are **self-flickering "candle" LEDs**. A tiny controller chip inside each LED makes it flicker on its own, so every light flickers out of step with the others and no extra electronics are needed.
 
@@ -72,7 +72,7 @@ Board size, mounting holes and pad positions: [`hardware/BOM.md`](hardware/BOM.m
 | 2 + 2 | AAA battery contacts: 2× spring plate (−), 2× flat plate (+) | 9 × 14 mm, with solder tab. [AliExpress](https://www.aliexpress.com/item/32884289489.html) |
 | 2 | Machine screw M2 × 8 (or M2 × 12), countersunk, Phillips | Battery cover (DIN 965 / ISO 7046), screwed into heat-set inserts |
 | 2 | Heat-set insert M2 (Ø 3.0 mm outside, 3 or 4 mm long) | Melted into the printed part for the battery cover screws |
-| — <!-- TODO: length --> | Stranded wire AWG 28 (Ø ≈ 0.32 mm), silicone insulation | Battery holder to J1/J5, switch to J4/J8, link between the two cells. Silicone doesn't melt when you solder |
+| — | Stranded wire AWG 28 (Ø ≈ 0.32 mm), silicone insulation | Battery holder to J1/J5 (red/black, 5.5 cm each), switch to J4/J8, link between the two cells. Lengths: [wire list](hardware/BOM.md#wire-list) |
 | 2 | Self-tapping screw M2 × 5, Phillips | Switch mounting ears |
 | 2 | Split lock washer M2 (spring washer, DIN 127) | Under the switch screws |
 | 4 | Self-tapping screw M2 × 6, Phillips | PCB (4 mounting holes, Ø 2.1 mm), screwed straight into the printed base |

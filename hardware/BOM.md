@@ -36,7 +36,21 @@ Order the PCB from `hardware/gerber/`, **or** build it on a piece of perfboard (
 | 2 | Self-tapping screw M2 × 5, Phillips | Switch mounting ears |
 | 2 | Split lock washer M2 (spring washer, DIN 127) | Under the switch screws |
 | 4 | Self-tapping screw M2 × 6, Phillips | PCB (4 mounting holes, Ø 2.1 mm), screwed straight into the printed base |
-| — | Stranded wire AWG 28 (Ø ≈ 0.32 mm), silicone insulation | Battery holder to J1/J5 and switch to J4/J8. Tin the ends before soldering. Silicone doesn't melt when you solder. TODO: length |
+| — | Stranded wire AWG 28 (Ø ≈ 0.32 mm), silicone insulation | Battery holder to J1/J5 and switch to J4/J8. Lengths and colors: see the [wire list](#wire-list) |
+
+## Wire list
+
+Stranded wire AWG 28 (Ø ≈ 0.32 mm) with silicone insulation, which doesn't melt when you solder.
+
+| Wire | From | To | Color | Length* |
+|---|---|---|---|---|
+| Battery + | Battery holder + | J5 (+) | Red | 5.5 cm |
+| Battery − | Battery holder − | J1 (−) | Black | 5.5 cm |
+| Switch | SW1 | J4 | Green | 1.5 cm |
+| Switch | SW1 | J8 | Green | 1.5 cm |
+| Cell link | Cell 1 − | Cell 2 + | Yellow | 1.5 cm |
+
+\* Length including the stripped ends. Tin (pre-solder) the bare ends: a tinned end is stiff, so it slides into the PCB hole easily and solders cleanly.
 
 ## Electrical notes
 
@@ -57,7 +71,7 @@ Board: **30.48 × 20 mm**, corner radius 2 mm. Positions are measured from the *
 | Mounting hole, top left | 2.1 mm | 5.08 mm | 16.35 mm |
 | Mounting hole, top right | 2.1 mm | 25.40 mm | 16.35 mm |
 
-The mounting holes are **20.32 mm apart horizontally** and **12.70 mm apart vertically**, both on the 2.54 mm grid (8 × 5 holes). On perfboard: pick one hole as the first mounting hole. The other three are 8 holes across and 5 holes up from it. Open those 4 holes up to 2.1 mm, then cut the board so that each mounting hole is 5.08 mm from the left or right edge and 3.65 mm from the top or bottom edge. The holes are centred on the board, so it comes out the same either way round.
+The mounting holes are **20.32 mm apart horizontally** and **12.70 mm apart vertically**, both on the 2.54 mm grid (8 × 5 holes). On perfboard: pick one hole as the first mounting hole. The other three are 8 holes across and 5 holes up from it. Open those 4 holes up to 2.1 mm, then cut the board so that each mounting hole is 5.08 mm from the left or right edge and 3.65 mm from the top or bottom edge. The holes are centered on the board, so it comes out the same either way round.
 
 <details>
 <summary>Pad positions (Ø 0.89 mm)</summary>
