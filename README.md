@@ -32,6 +32,12 @@ A small board (30.48 × 20 mm) inside the base connects everything. You can orde
   <img src="images/schematic.png" width="55%" alt="Schematic" />
 </p>
 
+<p align="center">
+  <img src="images/perfboard.jpg" width="60%" alt="First prototype on perfboard, mounted in the base, with the slide switch and battery wires" />
+  <br/>
+  <sub>The first prototype on perfboard, before the PCB was ordered. Works just as well.</sub>
+</p>
+
 | Pad | Connects to |
 |---|---|
 | J1 / J5 | Battery − / + |
