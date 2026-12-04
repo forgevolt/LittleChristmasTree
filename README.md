@@ -15,7 +15,7 @@ A small desk Christmas tree made of bent wire, eleven flickering LEDs and a 3D-p
   <img src="images/three-trees.jpg" width="80%" alt="Three LittleChristmasTrees glowing on a wood stove" />
 </p>
 
-▶️ **YouTube Short:** [Let It Glow – DIY Wire Christmas Tree](https://youtube.com/shorts/buTyDkAZyXY) · Full build video coming soon on [@forgevolt](https://youtube.com/@forgevolt) <!-- TODO: add the full build video link -->
+▶️ **Build video:** [Let It Glow – Building a Tiny Flickering Wire Christmas Tree](https://youtu.be/j7IsOhxzG7A) · **Short:** [Let It Glow – DIY Wire Christmas Tree](https://youtube.com/shorts/buTyDkAZyXY)
 
 ---
 
@@ -140,7 +140,7 @@ Five printed jigs make the wire tree accurate and repeatable. The STL files are 
 7. **Test the tree** with 3 V before you install it. A flicker LED put in backwards just stays dark.
 8. **Install:** push the wire ends through the base and solder them to J2/J3 (−) and J6/J7 (+). Use the **standoff guide** to keep a defined distance between the tree and the PCB. Then screw the slide switch into the base by its mounting ears, wire it to J4/J8 (tin the stranded wire ends before soldering), and connect the battery holder to J1 (−) and J5 (+), screw the PCB in place and close the battery cover.
 
-<!-- TODO: add photos for each step, or link chapter timestamps from the video -->
+📺 **Watch the steps in the build video:** [Bending the wire](https://youtu.be/j7IsOhxzG7A?t=44) · [LEDs](https://youtu.be/j7IsOhxzG7A?t=117) · [PCB & battery box](https://youtu.be/j7IsOhxzG7A?t=404) · [Heat-set inserts](https://youtu.be/j7IsOhxzG7A?t=559) · [Final assembly](https://youtu.be/j7IsOhxzG7A?t=602)
 
 ## Safety notes
 
